@@ -19,4 +19,4 @@ screen /dev/cu.usbmodem9999 9600
 ```
 Note that to **quit** `screen` you need to do C-a C-\ ("control-a, control-backslash") otherwise `screen` won't quit properly and you'll block the line. 
 
-[These instructions](https://support.microbit.org/support/solutions/articles/19000022103-outputing-serial-data-from-the-micro-bit-to-a-computer) say that you should use a baud rate of 115200 rather than 9600, but that did not work for me. (Perhaps it works with the version 2 micro:bits.)  
+[These instructions](https://support.microbit.org/support/solutions/articles/19000022103-outputing-serial-data-from-the-micro-bit-to-a-computer) say that you should use a baud rate of 115200 rather than 9600, but both ends need to agree. The `echo.c` program from Lab 0 of the Oxford course requires 9600. 
