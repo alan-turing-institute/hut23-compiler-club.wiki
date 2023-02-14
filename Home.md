@@ -3,6 +3,7 @@ Welcome to the hut23-compiler-club wiki!
 ## Getting started
 
 - Woefully inadequate [[Setup instructions]] for the BBC micro:bit compiler toolchain.
+- [[Connecting to the micro:bit]] from your Mac
 
 ## CPUs! How do they work?
 
