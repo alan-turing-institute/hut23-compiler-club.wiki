@@ -8,6 +8,13 @@ Welcome to the hut23-compiler-club wiki!
 
 - [Mike Spivey's Oxford course on digital systems](https://spivey.oriel.ox.ac.uk/digisys/Digital_Systems)
 
+## Documentation for ARM Cortex M0
+
+- [ARMv6-M Architecture Reference Manual](https://developer.arm.com/documentation/ddi0419/d/)
+- [Thumb 16-bit Instruction Set Quick Reference Card](https://developer.arm.com/documentation/qrc0006/e/)
+- [Cortex-M0 Devices Generic User Guide Version 1.0](https://developer.arm.com/documentation/dui0497/a/)
+- [Cortex-M0 Technical Reference Manual](https://developer.arm.com/documentation/ddi0432/c/)
+
 ## Further reading
 
 - [Ben Eater's YouTube channel](https://www.youtube.com/@BenEater/featured) - including a series on building an [8-bit CPU](https://www.youtube.com/watch?v=HyznrdDSSGM&list=PLowKtXNTBypGqImE405J2565dvjafglHU) from scratch with breadboard electronics
