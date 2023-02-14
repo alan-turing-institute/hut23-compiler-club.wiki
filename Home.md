@@ -8,6 +8,11 @@ Welcome to the hut23-compiler-club wiki!
 
 - [Mike Spivey's Oxford course on digital systems](https://spivey.oriel.ox.ac.uk/digisys/Digital_Systems)
 
+## GNU C Compiler Collection
+
+- [GNU C Compiler Collection](https://gcc.gnu.org/)
+- [GNU C, the language](https://www.gnu.org/software/gnu-c-manual/)
+
 ## Documentation for ARM Cortex M0
 
 - [ARMv6-M Architecture Reference Manual](https://developer.arm.com/documentation/ddi0419/d/)
