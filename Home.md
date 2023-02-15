@@ -5,6 +5,7 @@ Welcome to the hut23-compiler-club wiki!
 - Woefully inadequate [[Setup instructions]] for the BBC micro:bit compiler toolchain.
 - [[Connecting to the micro:bit]] from your Mac
 - Running the [[QEMU emulator]]
+- [[Debugging with gdb]] 
 
 ## CPUs! How do they work?
 
