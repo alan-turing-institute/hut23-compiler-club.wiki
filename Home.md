@@ -36,3 +36,5 @@ Welcome to the hut23-compiler-club wiki!
 - [TinyEMU](https://bellard.org/tinyemu/) - a small RISC-V and x86 emulator from Fabrice Bellard (the creator of [QEMU](https://www.qemu.org/), amongst other things!)
 - [The uxn virtual machine](http://100r.co/site/uxn.html) and [source](https://git.sr.ht/~rabbits/uxn) - a virtual machine for portable 8-bit games and graphics. The source code is small and approachable.  (The creators are artists who live on a yacht and make software within those constraints.)
 - [The nanopass framework](http://nanopass.org/index.html) 
+- [Hacker's delight](https://www.oreilly.com/library/view/hackers-delight-second/9780133084993/)
+- [Bit twiddling hacks](https://graphics.stanford.edu/~seander/bithacks.html)
