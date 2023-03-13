@@ -23,6 +23,9 @@ Welcome to the hut23-compiler-club wiki!
 - [Cortex-M0 Devices Generic User Guide Version 1.0](https://developer.arm.com/documentation/dui0497/a/)
 - [Cortex-M0 Technical Reference Manual](https://developer.arm.com/documentation/ddi0432/c/)
 
+## Rust on micro:bit
+- [[Rust on micro:bit]]: toolchain and code for writing and running Rust programs for micro:bit
+
 ## Further reading
 
 - [Ben Eater's YouTube channel](https://www.youtube.com/@BenEater/featured) - including a series on building an [8-bit CPU](https://www.youtube.com/watch?v=HyznrdDSSGM&list=PLowKtXNTBypGqImE405J2565dvjafglHU) from scratch with breadboard electronics
