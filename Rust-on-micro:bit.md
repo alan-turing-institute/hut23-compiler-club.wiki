@@ -1,5 +1,3 @@
-# Rust on micro:bit
-
 ## Code
 Clone [microbit-rs](https://github.com/alan-turing-institute/microbit-rs) fork providing Rust code and examples:
 ```
